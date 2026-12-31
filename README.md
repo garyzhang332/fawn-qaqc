@@ -65,3 +65,7 @@ The calls to the five checks are at the end of `WxTransferID`. They are commente
 In `Everyday_Range_check`, the cursor over the variables is limited to `M_ID = 1`.
 
 The `DEFINER` clause was removed from each `CREATE PROCEDURE` statement. Nothing else was changed.
+
+## License
+
+The code and the tables are released under the MIT License (see `LICENSE`).
