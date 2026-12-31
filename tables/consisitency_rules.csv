@@ -1,0 +1,5 @@
+rule_id,description,parameters_id,conditions,m_id,flag
+1,RH <90 when precepitation !=0,rh_2m_pct = m_5 | rain_2m_inches = m_8,m_5 < 90 AND m_8 > 0 ,5,61
+2,RH not approach 100% in the evening hour following a heavy rain event,rh_2m_pct = m_5 | rain_2m_inches = m_8 ,99 < m_5 < 100 AND hour(time) > 20 AND m_8 > 0.3,5,62
+3,low wind speed values are suspect when air temperatures are near or below 0,temp_air_2m_C = m_3 | wind_speed_max_10m_mph = m_14,0 < m_14 < 1 AND m_3 < 1,11,63
+4,Wind direction = 0 or null and wind speed != 0 or null,wind_speed_10m_mph = m_11 | wind_direction_10m_deg = m_12,(m_11 is null AND m_12 is not null) OR (m_11 is not null AND m_12 is null) OR (m_11 = 0 AND m_12 <> 0) OR (m_11 <> 0 AND m_12 = 0),11,64

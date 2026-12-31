@@ -1,0 +1,26 @@
+M_ID,measurement_nm,unit,Description
+1,temp_soil,C,Soil temperature measured at 10 cm below ground
+2,temp_air,C,Air temperature measured at 60 cm above ground
+3,temp_air,C,Air temperature measured at 2 m above ground
+4,temp_air,C,Air temperature measured at 10 m above ground
+5,humidity,%,Relative humidity measured at 2 m above ground
+6,air_pressure,mb,Air pressure measured at 2 m above ground
+7,leaf_wetness,?,Leaf wetness measured at 60 cm above ground
+8,rainfall,in,Rainfall measured at 2 m above ground
+9,rainfall_backup,in,Rainfall measured at 2 m above ground
+10,solar_radiation,W/m^2,Radiant flux density measured at 2 m above ground
+11,wind_speed,mph,Wind speed measured at 10 m above ground
+12,wind_direction,deg,Wind direction measured at 10 m above ground
+13,wind_direction,deg,Wind direction (standard deviation) measured at 10 m above ground
+14,wind_speed_max,mph,Max wind speed measured at 10 m above ground during the measurement time step
+15,wind_speed_max,hh-mm,Time of the occurence of the max wind speed
+16,wind_speed_min,mph,Min wind speed measured at 10 m above ground during the measurement time step
+17,wind_speed_min,hh-mm,Time of the occurence of the min wind speed
+18,radiant_flux,kJ/m^2,Total radiant flux measured at 2 m above ground
+19,wet_bulb,C,Wet-bulb temperature measured at 2 m above ground
+20,dew_point,C,Dew point temperature measured at 2 m above ground
+21,vapor_pressure,kPa,Vapor pressure measured at 2 m above ground
+22,vapor_pressure_sat,kPa,Saturate vapor pressure measured at 2 m above ground
+23,vapor_pressure_def,kPa,Vapor pressure defecit measured at 2 m above ground
+24,last_update,UTC,Current timestamp
+25,batt,%?,Battery status

@@ -1,0 +1,12 @@
+F_ID,Description
+0,Passed all quality control and consistency checks
+1,Suspect
+2,Warning
+3,Erroneous
+4,Missing Data
+5,Repeated Data
+7,Step check
+61,Consistency rule_id = 1
+62,Consistency rule_id = 2
+63,Consistency rule_id = 3
+64,Consistency rule_id = 4
